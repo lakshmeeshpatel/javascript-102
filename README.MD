@@ -1,4 +1,7 @@
-// This repo consists of all javascript practices from beginner to advanced
 
+
+
+
+Stack and Heap memory
 
 ![Stack vs Heap Diagram](./stackvsheap.png)
